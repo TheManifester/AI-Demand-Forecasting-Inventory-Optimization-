@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 streamlit
 pandas
 numpy
@@ -5,3 +6,9 @@ matplotlib
 scikit-learn
 xgboost
 lightgbm
+=======
+streamlit>=1.35
+pandas>=2.1
+numpy>=1.26
+plotly>=5.20
+>>>>>>> d805dbc470c4d5b26f533b02bfb9bd9c633dfece
